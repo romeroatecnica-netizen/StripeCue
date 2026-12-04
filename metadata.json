@@ -1,0 +1,6 @@
+{
+  "name": "StripeCue — Stripe Fee, Reverse Charge & Net Payout Calculator",
+  "description": "Calculate exact Stripe processing fees, reverse gross-up invoice amounts, FX conversion, SEPA Direct Debit, and net payouts for EU, UK, US, and international cards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
